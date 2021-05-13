@@ -26,7 +26,7 @@ En el proyecto desarrollado, para poder tener outputs por pantalla era necesario
 
 8. Si la instalación mediante nuestros pasos no funciona, [aquí](https://lazyfoo.net/tutorials/SDL/01_hello_SDL/index.php) hay un tutorial en inglés de instalación para todos los sistemas operativos y para otros compiladores.
 
-9. IMPORTANTE, todos los miembros deberán incluir estas carpetas de manera local porque hay archivos como los .dll que no los sincroniza bien.
+9. IMPORTANTE, todos los miembros deberán incluir estas carpetas de manera local porque hay archivos como los .dll que GITHUB no no sincroniza bien.
 
 
 
