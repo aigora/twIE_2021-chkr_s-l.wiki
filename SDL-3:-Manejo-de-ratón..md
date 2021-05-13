@@ -1,14 +1,12 @@
-´´´c
-int x,y;
-    x=0;
-    y=0;
+Por último, en el proyecto también hemos recibido los imputs que hemos recibido mediante el ratón. Para ello, es necesario crear un evento de ratón. Posteriormente, se mete todo en dos bucles, el primero que repetirá la función en bucle y el segundo que leerá que botones hemos pulsado (con el click izquierdo) y si han sido de ratón ejecuta un switch-case. Si hemos apretado en cerrar la ventana termina con el bucle y si pulsamos en cualquier otro punto de la ventana creada nos muestra sus coordenadas.
 
-    bool funciona=true;
-    SDL_Event mouse;
+```c
+int x,y;
+bool funciona=true;
+SDL_Event mouse;
 
     while(funciona)
     {
-        int i=0; int k=-1;
         while(SDL_PollEvent(&mouse)!=0)
         {
             switch(mouse.type)
@@ -26,4 +24,4 @@ int x,y;
            }
         }
     }
-´´´
+```
