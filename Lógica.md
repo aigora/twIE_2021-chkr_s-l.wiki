@@ -1,0 +1,1 @@
+Explica las funciones puede comer y puede mover
