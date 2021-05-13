@@ -28,6 +28,7 @@ En el proyecto desarrollado, para poder tener outputs por pantalla era necesario
 
 9. IMPORTANTE, todos los miembros deberán incluir estas carpetas de manera local porque hay archivos como los .dll que GITHUB no no sincroniza bien.
 
+10. Si el proceso no funcionará también es posible instalarlo dentro de la propia ruta de instalación de CodeBlocks aunque no es recomendable.
 
 
 
