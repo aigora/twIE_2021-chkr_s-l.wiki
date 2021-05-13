@@ -1,4 +1,4 @@
-Por último, en el proyecto también hemos recibido los imputs que hemos recibido mediante el ratón. Para ello, es necesario crear un evento de ratón. Posteriormente, se mete todo en dos bucles, el primero que repetirá la función en bucle y el segundo que leerá que botones hemos pulsado (con el click izquierdo) y si han sido de ratón ejecuta un switch-case. Si hemos apretado en cerrar la ventana termina con el bucle y si pulsamos en cualquier otro punto de la ventana creada nos muestra sus coordenadas. **Importante usar la librería de booleanos para poder usarlos**
+Por último, en el proyecto también hemos recibido los imputs que hemos recibido mediante el ratón. Para ello, es necesario crear un evento de ratón. Posteriormente, se mete todo en dos bucles, el primero que repetirá la función en bucle y el segundo que leerá que botones hemos pulsado (con el click izquierdo) y si han sido de ratón ejecuta un switch-case. Si hemos apretado en cerrar la ventana termina con el bucle y si pulsamos en cualquier otro punto de la ventana creada nos muestra sus coordenadas. **Importante importar la librería de booleanos para poder usarlos**
 
 ```c
 int x,y;
