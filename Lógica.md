@@ -25,5 +25,6 @@ for (k=0;k<32;k++) //Se reinicia el tablero
 }
 ```
 <pre>
+<h1>¿Cómo funciona el juego en sí?</h1>
 
 </pre>
