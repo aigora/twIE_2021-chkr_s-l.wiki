@@ -1,3 +1,4 @@
+<pre>
 <h1>¿Cómo sabe el programa en que situación se encuentra la 
 partida?</h1>
 <pre>
@@ -28,6 +29,18 @@ for (k=0;k<32;k++) //Se reinicia el tablero
 <h1>¿Cómo funciona el juego en sí?</h1>
 <h3>El bucle principal</h3>
 <pre>
-El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, cuando la función
-terminar partida no devuelva un 0. (La función terminar partida se analizara en detalle más adelante)
-</pre>
+El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, hasta que la función
+terminar partida devuelva un numero distinto de 0. (La función terminar partida se analizara en detalle más adelante)<br><br>
+
+Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de los jugadores.</pre>
+```c
+if (colorBot == turno % 2)
+{
+    //La IA hace su turno
+}
+else
+{
+    //El jugador hace su turno
+}
+```
+La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado</pre>
