@@ -70,7 +70,53 @@ if(posicion!=-1)
 ```
 <pre>En el caso de que la posición seleccionada sea una de las casillas jugables, se borrarían los círculos de selección anteriores
 si los hubiera, y si en la posición seleccionada hay una pieza del color al que le toca mover en este turno, esta se almacena en la
-variable pieza, y esta puede hacer algún movimiento, estos se dibujan. Esto se realiza a partir de las variable movimientosPosibles,
-que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles, que contiene, entre otras cosas, las piezas que pueden
-comer en un turno dad y la posición a la que llegan tras comer. Estas variables estan explicadas a fondo en las funciones puedeMover y
-puedeComer respectivamente.</pre>
+variable pieza, y esta puede hacer algún movimiento, estos se dibujan.</pre>
+```c
+if(tablero[posicion]%3==turno%2) //Si la pieza selecciona corresponde al color elegido
+{
+    if(pieza!=-1) //Se ha deseleccionado una pieza y se actualiza gráficamente
+    {
+        if(nComidas_posibles==-1)
+        {
+            for(i=0;i<=nMovimientos_posibles;i++)
+            {
+                Pintar(tablero,movimientosPosibles[i],false,Render,dim_cas);
+            }
+        }
+        else
+        {
+            for(i=0;i<=nComidas_posibles;i++)
+            {
+                if(comidasPosibles[i][0]==pieza)
+                {
+                    Pintar(tablero, comidasPosibles[i][2],false,Render,dim_cas);
+                }
+            }
+        }
+        Pintar(tablero,pieza,false,Render,dim_cas);
+    }
+    pieza=posicion; //Se selecciona una pieza y se dibuja en modo seleccionado
+    nMovimientos_posibles=puedeMover( tablero,pieza,movimientosPosibles);
+    if(nComidas_posibles==-1)
+    {
+        for(i=0;i<=nMovimientos_posibles;i++)
+        {
+            Pintar(tablero,movimientosPosibles[i],true,Render,dim_cas);
+        }
+    }
+    else
+    {
+        for(i=0;i<=nComidas_posibles;i++)
+        {
+            if(comidasPosibles[i][0]==pieza)
+            {
+                Pintar(tablero, comidasPosibles[i][2],true,Render,dim_cas);
+            }
+        }
+    }
+    Pintar(tablero,pieza,true,Render,dim_cas);
+```
+<pre>Esto se realiza a partir de las variable movimientosPosibles,que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles,
+que contiene, entre otras cosas, las piezas que pueden comer en un turno dad y la posición a la que llegan tras comer. Estas
+variables estan explicadas a fondo en las funciones
+puedeMover y puedeComer respectivamente.</pre>
