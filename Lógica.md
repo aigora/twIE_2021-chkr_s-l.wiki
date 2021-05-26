@@ -4,14 +4,15 @@ partida?</h1>
 El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de 
 los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.
 <a href="https://ibb.co/f1jCH1g"><img src="https://i.ibb.co/f1jCH1g/Numeracion-del-tablero.png" alt="Numeracion-del-tablero" border="0" ></a>
-De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</pre>
+De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.
 <h3>¿Con qué valor se almacena cada tipo de ficha en el array tablero?</h3>
-<pre>    Peón amarillo: 0
+    Peón amarillo: 0
     Peón morado: 1
     Casilla vacía: 2
     Dama amarilla: 3
     Dama morada: 4<br><br>
 Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.</pre>
+
 ```c 
 for (k=0;k<32;k++) //Se reinicia el tablero
 {
@@ -23,6 +24,7 @@ for (k=0;k<32;k++) //Se reinicia el tablero
         tablero[k]=0;
 }
 ```
+
 <h1>¿Cómo funciona el juego en sí?</h1>
 <h3>El bucle principal</h3>
 <pre>
