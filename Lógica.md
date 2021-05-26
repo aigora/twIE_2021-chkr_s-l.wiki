@@ -74,26 +74,26 @@ variable pieza, y esta puede hacer algún movimiento, estos se dibujan.</pre>
 ```c
 if(tablero[posicion]%3==turno%2) //Si la pieza selecciona corresponde al color elegido
 {
-    if(pieza!=-1) //Se ha deseleccionado una pieza y se actualiza gráficamente
+    if(pieza!=-1) //Había una pieza seleccionada previamente
     {
-        if(nComidas_posibles==-1)
+        if(nComidas_posibles==-1) //Si ninguna pieza puede comer en este turno
         {
-            for(i=0;i<=nMovimientos_posibles;i++)
+            for(i=0;i<=nMovimientos_posibles;i++) //Para cada movimiento que puede hacer la pieza que estaba seleccionada
             {
-                Pintar(tablero,movimientosPosibles[i],false,Render,dim_cas);
+                Pintar(tablero,movimientosPosibles[i],false,Render,dim_cas); //Borra la selección de esa casilla
             }
         }
         else
         {
-            for(i=0;i<=nComidas_posibles;i++)
+            for(i=0;i<=nComidas_posibles;i++) //Para cada comida que puede hacer cada pieza en este turno
             {
-                if(comidasPosibles[i][0]==pieza)
+                if(comidasPosibles[i][0]==pieza) //Si la pieza que estaba seleccionada es la pieza que puede comer
                 {
-                    Pintar(tablero, comidasPosibles[i][2],false,Render,dim_cas);
+                    Pintar(tablero, comidasPosibles[i][2],false,Render,dim_cas); //Borra la selección de esa casilla
                 }
             }
         }
-        Pintar(tablero,pieza,false,Render,dim_cas);
+        Pintar(tablero,pieza,false,Render,dim_cas); //Borra la selección de esa pieza
     }
     pieza=posicion; //Se selecciona una pieza y se dibuja en modo seleccionado
     nMovimientos_posibles=puedeMover( tablero,pieza,movimientosPosibles);
