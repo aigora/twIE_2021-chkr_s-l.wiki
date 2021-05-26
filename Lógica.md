@@ -152,7 +152,8 @@ else
 }
 ```
 
-<pre>Si se puede comer entonces se actualiza el tablero cambiando la pieza seleccionada a la posición seleccionada, borrando tanto la
+<pre><b>Comer:<br></b>
+Si se puede comer entonces se actualiza el tablero cambiando la pieza seleccionada a la posición seleccionada, borrando tanto la
 pieza de su posición anterior como la pieza comida y comprobando si la pieza movida se corona. Tras esto se actualiza visualmente el
 tablero y se comprueba si la pieza que ha comido puede comer de nuevo. En caso negativo se pasa turno, se mira las piezas que puede
 comer el siguiente jugador en su turno y se comprueba si se ha acabado la partida, y en caso negativo, no se hace nada, dejando que
@@ -202,4 +203,3 @@ if(pasar_turno)
 //se ha terminado la partida
 }
 ```
-<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/SDL-2:-Gu%C3%ADa-de-uso-de-la-librer%C3%ADa-SDL-para-un-proyecto-con-interfaz-gr%C3%A1fica">fkljhbdskvljb</a>
