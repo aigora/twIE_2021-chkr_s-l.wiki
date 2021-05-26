@@ -116,7 +116,6 @@ if(tablero[posicion]%3==turno%2) //Si la pieza selecciona corresponde al color e
     }
     Pintar(tablero,pieza,true,Render,dim_cas);
 ```
-<pre>Esto se realiza a partir de las variable movimientosPosibles,que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles,
-que contiene, entre otras cosas, las piezas que pueden comer en un turno dad y la posición a la que llegan tras comer. Estas
-variables estan explicadas a fondo en las funciones
-puedeMover y puedeComer respectivamente.</pre>
+<pre>Esto se realiza a partir de las variable movimientosPosibles,que contiene las posiciones a donde puede mover una pieza dada, y
+comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dad y la posición a la que llegan tras
+comer. Estas variables estan explicadas a fondo en las funciones puedeMover y puedeComer respectivamente.</pre>
