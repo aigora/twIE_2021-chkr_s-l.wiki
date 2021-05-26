@@ -11,8 +11,8 @@ De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo m
     Dama amarilla: 3
     Dama morada: 4
 
-Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.
-´´´c 
+Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.</pre>
+```c 
 for (k=0;k<32;k++) //Se reinicia el tablero
 {
     if(k<=11)
@@ -22,4 +22,6 @@ for (k=0;k<32;k++) //Se reinicia el tablero
     else if(k<=31)
         tablero[k]=0;
 }´´´
+<pre>
+
 </pre>
