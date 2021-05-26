@@ -197,7 +197,8 @@ turno_sin_comidos = 0;
 if(pasar_turno)
 {
     turno++; //Se pasa turno
-    nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se miran las comidas que se pueden hacer en el tuno siguiente
+    nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se miran las comidas que se pueden hacer en el tuno
+//siguiente
     fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba
 //si se ha terminado la partida
 }
