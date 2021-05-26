@@ -25,6 +25,8 @@ for (k=0;k<32;k++) //Se reinicia el tablero
 }
 ```
 <h1>¿Cómo funciona el juego en sí?</h1>
+<h3>El bucle principal<h3>
 <pre>
-
+El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, cuando la función
+terminar partida no devuelva un 0. (La función terminar partida se analizara en detalle más adelante)
 </pre>
