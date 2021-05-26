@@ -174,8 +174,8 @@ for(j=0; j<=nComidas_posibles; j++)
 {
     if (pieza == comidasPosibles[j][0])
     {
-        Pintar(tablero, comidasPosibles[j][2], false, Render, dim_cas); //Deseleccionar el resto de casillas a donde podía mover tras
-//comer la pieza seleccionada
+        Pintar(tablero, comidasPosibles[j][2], false, Render, dim_cas); //Deseleccionar el resto de casillas a donde podía mover
+//tras comer la pieza seleccionada
     }
 }
 
