@@ -167,8 +167,8 @@ tablero[comidasPosibles[n][1]] = 2; //Quita la ficha comida
 coronar(tablero); //Se comprueba si se corona
 for(j=0; j<=2; j++)
 {
-     Pintar(tablero, comidasPosibles[n][j], false, Render, dim_cas); //Borrar la pieza la posición en la que estaba la pieza movida y
-//la comida
+     Pintar(tablero, comidasPosibles[n][j], false, Render, dim_cas); //Borrar la pieza la posición en la que estaba la pieza movida
+//y la comida
 }
 for(j=0; j<=nComidas_posibles; j++)
 {
@@ -197,10 +197,9 @@ turno_sin_comidos = 0;
 if(pasar_turno)
 {
     turno++; //Se pasa turno
-    nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se miran las comidas que se pueden hacer en el tuno
-//siguiente
-    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba
-//si se ha terminado la partida
+    nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se miran las comidas que se pueden hacer en el tuno siguiente
+    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba si
+//se ha terminado la partida
 }
 ```
 
