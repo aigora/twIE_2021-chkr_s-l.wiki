@@ -10,8 +10,7 @@ De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo m
     Peón morado: 1
     Casilla vacía: 2
     Dama amarilla: 3
-    Dama morada: 4
-
+    Dama morada: 4<br><br>
 Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.</pre>
 ```c 
 for (k=0;k<32;k++) //Se reinicia el tablero
