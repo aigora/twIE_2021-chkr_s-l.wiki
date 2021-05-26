@@ -202,4 +202,4 @@ if(pasar_turno)
 //se ha terminado la partida
 }
 ```
-
+<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/SDL-2:-Gu%C3%ADa-de-uso-de-la-librer%C3%ADa-SDL-para-un-proyecto-con-interfaz-gr%C3%A1fica">fkljhbdskvljb</a>
