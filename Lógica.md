@@ -160,3 +160,46 @@ al dar la vuelta el bucle el mismo jugador juegue como si fuese un turno nuevo. 
 inicializa pieza a -1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable explicada en 
 terminar_partida) a 0 porque se ha comido en este turno.</pre>
 
+```c
+tablero[comidasPosibles[n][2]] = tablero[comidasPosibles[n][0]]; //Devuelve el valor en la posición querida
+tablero[comidasPosibles[n][0]] = 2; //Quita la ficha movida
+tablero[comidasPosibles[n][1]] = 2; //Quita la ficha comida
+coronar(tablero); //Se comprueba si se corona
+for(j=0; j<=2; j++)
+{
+     Pintar(tablero, comidasPosibles[n][j], false, Render, dim_cas); //Borrar la pieza la posición en la que estaba la pieza movida y
+//la comida
+}
+for(j=0; j<=nComidas_posibles; j++)
+{
+    if (pieza == comidasPosibles[j][0])
+    {
+        Pintar(tablero, comidasPosibles[j][2], false, Render, dim_cas); //Deseleccionar el resto de casillas a donde podía mover tras
+//comer la pieza seleccionada
+    }
+}
+
+nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se mira que piezas pueden comer este turno después de haber comido
+//la seleccionada
+
+pasar_turno=true;
+for(j=0; j<=nComidas_posibles; j++) //Para cada pieza que puede mover en este turno después de haber comido la otra seleccionada
+{
+    if(posicion == comidasPosibles[j][0]) //Si la pieza que ha movido puede volver a mover
+    {
+        pasar_turno = false;
+    }
+}
+
+pieza = -1;
+turno_sin_comidos = 0;
+
+if(pasar_turno)
+{
+    turno++; //Se pasa turno
+    nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se miran las comidas que se pueden hacer en el tuno siguiente
+    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba si se
+//ha terminado la partida
+}
+```
+
