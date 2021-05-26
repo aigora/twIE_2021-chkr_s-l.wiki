@@ -127,8 +127,8 @@ comer. Estas variables estan explicadas a fondo en las funciones puedeMover y pu
 
 En el caso de que ya haya una ficha seleccionada y no se pulse en otra del mismo color, se busca el el array comidasPosibles la pieza
 como posición inicial y la posición como posición final, y en caso de encontrarse, se guarda en índice del array (n) en el que esto
-ocurre porque este es el movimiento que se da, siendo este una comida de ficha. En caso contrario el índice (n) quedará a -1, simbolizando
-que no se da una comida.</pre>
+ocurre porque este es el movimiento que se da, siendo este una comida de ficha. En caso contrario el índice (n) quedará a -1,
+simbolizando que no se da una comida.</pre>
 
 ```c
 else if(pieza != -1) //Si hay una pieza seleccionada
@@ -154,9 +154,9 @@ else
 
 <pre>Si se puede comer entonces se actualiza el tablero cambiando la pieza seleccionada a la posición seleccionada, borrando tanto la
 pieza de su posición anterior como la pieza comida y comprobando si la pieza movida se corona. Tras esto se actualiza visualmente el
-tablero y se comprueba si la pieza que ha comido puede comer de nuevo. En caso negativo se pasa turno, se mira las piezas que puede comer
-el siguiente jugador en su turno y se comprueba si se ha acabado la partida, y en caso negativo, no se hace nada, dejando que al dar la
-vuelta el bucle el mismo jugador juegue como si fuese un turno nuevo. Después de comprobar esto, y en ambos casos, se inicializa pieza a
--1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable explicada en terminar_partida) a 0 porque se
-ha comido en este turno.</pre>
+tablero y se comprueba si la pieza que ha comido puede comer de nuevo. En caso negativo se pasa turno, se mira las piezas que puede
+comer el siguiente jugador en su turno y se comprueba si se ha acabado la partida, y en caso negativo, no se hace nada, dejando que al 
+dar la vuelta el bucle el mismo jugador juegue como si fuese un turno nuevo. Después de comprobar esto, y en ambos casos, se inicializa 
+pieza a -1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable explicada en terminar_partida) a 0
+porque se ha comido en este turno.</pre>
 
