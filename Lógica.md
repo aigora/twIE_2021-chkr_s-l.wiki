@@ -5,7 +5,10 @@ partida?</h1>
 los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.
 <a href="https://ibb.co/f1jCH1g"><img src="https://i.ibb.co/f1jCH1g/Numeracion-del-tablero.png" alt="Numeracion-del-tablero" border="0" ></a>
 De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</pre>
+
+
 <h3>¿Con qué valor se almacena cada tipo de ficha en el array tablero?</h3>
+
 <pre>    Peón amarillo: 0
     Peón morado: 1
     Casilla vacía: 2
@@ -24,6 +27,9 @@ for (k=0;k<32;k++) //Se reinicia el tablero
         tablero[k]=0;
 }
 ```
+
+
+
 
 <h1>¿Cómo funciona el juego en sí?</h1>
 <h3>El bucle principal</h3>
@@ -44,10 +50,24 @@ else
 ```
 <pre>La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado. 
 colorBot se asigna al seleccionar el modo de juego y sirve para anotar si el bot está activo y en caso de que lo esté, con 
-que color está jugando. En caso de estar en modo multijhugador la condición del if nunca se verificaría y el juego se da
+que color está jugando. En caso de estar en modo multijugador la condición del if nunca se verificaría y el juego se da
 exclusivamente en la cláusula else, que comentaremos a continuación.</pre>
+
+
 <h3>El juego en el turno de un jugador</h3>
+
 <pre>Lo primero que se ejecuta en el turno de un jugador es la función pos_raton, la cual devuelve la casilla que se a pulsado
-(su valor de 0 a 31 segun el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero o en 
+(su valor de 0 a 31 según el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero o en 
 las casillas negras, donde no se pueden colocar fichas).
-</pre>
+Tras esto comprueba si se ha pulsado un lugar válido. Si no fuese así, el bucle ejecuta de nuevo desde el principio hasta que la
+posición sea una válida.</pre>
+```c
+posicion=pos_raton(dim_cas,32);
+if(posicion!=-1)
+{
+   //Siguiente código
+}
+```
+<pre>En el caso de que la posición seleccionada sea una de las casillas jugables, se borrarían los círculos de selección anteriores
+si los hubiera, y si en la posición seleccionada hay una pieza del color al que le toca mover en este turno, esta se almacena en la
+variable pieza, y esta puede hacer algún movimiento, estos se dibujan. Esto se realiza a partir de las variable movimientosPosibles, que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dad y la posición a la que llegan tras comer. Estas variables estan explicadas a fondo en las funciones puedeMover y puedeComer respectivamente.</pre>
