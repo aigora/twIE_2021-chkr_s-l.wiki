@@ -70,4 +70,7 @@ if(posicion!=-1)
 ```
 <pre>En el caso de que la posición seleccionada sea una de las casillas jugables, se borrarían los círculos de selección anteriores
 si los hubiera, y si en la posición seleccionada hay una pieza del color al que le toca mover en este turno, esta se almacena en la
-variable pieza, y esta puede hacer algún movimiento, estos se dibujan. Esto se realiza a partir de las variable movimientosPosibles, que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dad y la posición a la que llegan tras comer. Estas variables estan explicadas a fondo en las funciones puedeMover y puedeComer respectivamente.</pre>
+variable pieza, y esta puede hacer algún movimiento, estos se dibujan. Esto se realiza a partir de las variable movimientosPosibles,
+que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles, que contiene, entre otras cosas, las piezas que pueden
+comer en un turno dad y la posición a la que llegan tras comer. Estas variables estan explicadas a fondo en las funciones puedeMover y
+puedeComer respectivamente.</pre>
