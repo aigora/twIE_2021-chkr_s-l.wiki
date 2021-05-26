@@ -42,6 +42,10 @@ Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de 
 if (colorBot == turno % 2)
 {
     //La IA hace su turno
+    turno++;
+    nComidas_posibles = puedeComer(tablero, turno, comidasPosibles);
+    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
+comprueba si se ha terminado la partida
 }
 else
 {
