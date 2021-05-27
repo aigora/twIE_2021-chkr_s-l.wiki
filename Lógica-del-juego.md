@@ -206,7 +206,7 @@ if(pasar_turno)
 <pre><b>Comprobar si es posible mover y hacerlo en caso afirmativo:<br></b>
 </pre>
 
-´´´c
+```c
 if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
 {
     for (i=0; i<=nMovimientos_posibles; i++) //Para cada movimiento que puede hacer la pieza seleccionada
@@ -235,4 +235,4 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
         }
     }
 }
-´´´
+```
