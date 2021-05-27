@@ -42,8 +42,8 @@ if (colorBot == turno % 2)
     //La IA hace su turno
     turno++;
     nComidas_posibles = puedeComer(tablero, turno, comidasPosibles);
-    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba
-//si se ha terminado la partida
+    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
+//comprueba si se ha terminado la partida
 }
 else
 {
@@ -51,16 +51,16 @@ else
 }
 ```
 <pre>La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado. 
-colorBot se asigna al seleccionar el modo de juego y sirve para anotar si el bot está activo y en caso de que lo esté, con 
-que color está jugando. En caso de estar en modo multijugador la condición del if nunca se verificaría y el juego se da
-exclusivamente en la cláusula else, que comentaremos a continuación.</pre>
+colorBot se asigna al seleccionar el modo de juego y sirve para anotar si el bot está activo y en caso de que lo esté,
+con que color está jugando. En caso de estar en modo multijugador la condición del if nunca se verificaría y el juego
+se da exclusivamente en la cláusula else, que comentaremos a continuación.</pre>
 
 
 <h3>El juego en el turno de un jugador</h3>
 
 <pre>Lo primero que se ejecuta en el turno de un jugador es la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/SDL-3:-Manejo-de-rat%C3%B3n.">función pos_raton</a>, la cual devuelve la casilla que se ha pulsado
-(su valor de 0 a 31 según el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero o en 
-las casillas negras, donde no se pueden colocar fichas).
+(su valor de 0 a 31 según el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero
+o en las casillas negras, donde no se pueden colocar fichas).<br>
 Tras esto comprueba si se ha pulsado un lugar válido. Si no fuese así, el bucle ejecuta de nuevo desde el principio hasta que la
 posición sea una válida.</pre>
 ```c
