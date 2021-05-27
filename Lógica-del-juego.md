@@ -50,10 +50,10 @@ else
     //El jugador hace su turno
 }
 ```
-<pre>La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado. 
+<p><pre>La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado. 
 colorBot se asigna al seleccionar el modo de juego y sirve para anotar si el bot está activo y en caso de que lo esté,
 con que color está jugando. En caso de estar en modo multijugador la condición del if nunca se verificaría y el juego
-se da exclusivamente en la cláusula else, que comentaremos a continuación.</pre>
+se da exclusivamente en la cláusula else, que comentaremos a continuación.</pre></p>
 
 
 <h3>El juego en el turno de un jugador</h3>
