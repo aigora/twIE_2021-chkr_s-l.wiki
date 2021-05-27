@@ -230,8 +230,8 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
             turno++; //Se pasa turno
             nComidas_posibles=puedeComer(tablero, turno, comidasPosibles); //Se comprueban las piezas que pueden comer en el turno
 //siguiente
-            fin_partida=terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba 
-//si se ha terminado la partida
+            fin_partida=terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
+//comprueba si se ha terminado la partida
         }
     }
 }
