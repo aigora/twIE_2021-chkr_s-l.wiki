@@ -183,8 +183,8 @@ for(j=0; j<=nComidas_posibles; j++)
     }
 }
 
-nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se mira que piezas pueden comer este turno después de
-//haber comido la seleccionada
+nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se mira que piezas pueden comer este turno después
+//de haber comido la seleccionada
 
 pasar_turno=true;
 for(j=0; j<=nComidas_posibles; j++) //Para cada pieza que puede mover en este turno después de haber comido la otra
@@ -204,8 +204,8 @@ if(pasar_turno)
     turno++; //Se pasa turno
     nComidas_posibles = puedeComer(tablero,turno,comidasPosibles); //Se miran las comidas que se pueden hacer en el
 //tuno siguiente
-    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
-//comprueba si se ha terminado la partida
+    fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles);
+//Se comprueba si se ha terminado la partida
 }
 ```
 <b>Comprobar si es posible mover y hacerlo en caso afirmativo:<br></b>
