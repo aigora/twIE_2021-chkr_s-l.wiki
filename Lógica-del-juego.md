@@ -60,7 +60,7 @@ exclusivamente en la cláusula else, que comentaremos a continuación.</pre>
 
 <h3>El juego en el turno de un jugador</h3>
 
-<pre>Lo primero que se ejecuta en el turno de un jugador es la función pos_raton, la cual devuelve la casilla que se a pulsado
+<pre>Lo primero que se ejecuta en el turno de un jugador es la función pos_raton, la cual devuelve la casilla que se ha pulsado
 (su valor de 0 a 31 según el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero o en 
 las casillas negras, donde no se pueden colocar fichas).
 Tras esto comprueba si se ha pulsado un lugar válido. Si no fuese así, el bucle ejecuta de nuevo desde el principio hasta que la
