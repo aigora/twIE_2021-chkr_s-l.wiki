@@ -159,9 +159,9 @@ else
 Si se puede comer entonces se actualiza el tablero cambiando la pieza seleccionada a la posición seleccionada, borrando tanto la
 pieza de su posición anterior como la pieza comida y comprobando si la pieza movida se <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-Coronar">corona</a>. Tras esto se actualiza visualmente el
 tablero y se comprueba si la pieza que ha comido puede comer de nuevo. En caso negativo se pasa turno, se mira las piezas que puede
-comer el siguiente jugador en su turno y se comprueba si se ha acabado la partida (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">Función terminar_partida</a>), y en caso negativo, no se hace nada, dejando que
-al dar la vuelta el bucle el mismo jugador juegue como si fuese un turno nuevo. Después de comprobar esto, y en ambos casos, se
-inicializa pieza a -1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable utilizada en 
+comer el siguiente jugador en su turno y se comprueba si se ha acabado la partida (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">Función terminar_partida</a>), y en caso negativo, no
+se hace nada, dejando que al dar la vuelta el bucle el mismo jugador juegue como si fuese un turno nuevo. Después de comprobar esto, y en
+ambos casos, se inicializa pieza a -1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable utilizada en 
 <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">terminar_partida</a>) a 0 porque se ha comido en este turno.</pre>
 
 ```c
@@ -208,9 +208,9 @@ if(pasar_turno)
 ```
 <pre><b>Comprobar si es posible mover y hacerlo en caso afirmativo:<br></b>
 En el caso de que la pieza seleccionada no se encuentre entre las piezas que pueden comer, se comprueba si hay piezas que puedan
-comer, y en caso negativo, se mueve si la pieza puede realizar algún movimiento (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeMover">Función puedeMover</a>). Para mover se actualiza la función tablero con la
-nueva posición de la ficha y quitándola de la casilla en la que se encontraba antes. Tras esto se pintas las casillas que se han
-alterado, se deselecciona la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">Función puedeComer</a>) y se lanza la función
+comer, y en caso negativo, se mueve si la pieza puede realizar algún movimiento (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeMover">Función puedeMover</a>). Para mover se actualiza la
+función tablero con la nueva posición de la ficha y quitándola de la casilla en la que se encontraba antes. Tras esto se pintas las
+casillas que se han alterado, se deselecciona la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">Función puedeComer</a>) y se lanza la función
 <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">fin_partida</a> para ver si esta se ha acabado.</pre>
 
 ```c
