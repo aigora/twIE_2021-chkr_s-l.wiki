@@ -204,7 +204,11 @@ if(pasar_turno)
 }
 ```
 <pre><b>Comprobar si es posible mover y hacerlo en caso afirmativo:<br></b>
-</pre>
+En el caso de que la pieza seleccionada no se encuentre entre las piezas que pueden comer, se comprueba si hay piezas que puedan comer,
+y en caso negativo, se mueve si la pieza puede realizar algún movimiento. Para mover se actualiza la función tablero con la nueva posición
+de la ficha y quitándola de la casilla en la que se encontraba antes. Tras esto se pintas las casillas que se han alterado, se desselecciona
+la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este y se lanza la función fin_partida para ver si esta se ha
+acabado.</pre>
 
 ```c
 if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
@@ -228,9 +232,9 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
             turno_sin_comidos++;
 
             turno++; //Se pasa turno
-            nComidas_posibles=puedeComer(tablero, turno, comidasPosibles); //Se comprueban las piezas que pueden comer en el turno
+            nComidas_posibles = puedeComer(tablero, turno, comidasPosibles); //Se comprueban las piezas que pueden comer en el turno
 //siguiente
-            fin_partida=terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
+            fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
 //comprueba si se ha terminado la partida
         }
     }
