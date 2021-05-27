@@ -229,7 +229,7 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
 
             for(j=0; j<=nMovimientos_posibles; j++) //Se corrige la parte gráfica
             {
-                Pintar(tablero, movimientosPosibles[j], false, Render, dim_cas); //Se borran los circulos de selección
+                Pintar(tablero, movimientosPosibles[j], false, Render, dim_cas);//Se borran los circulos de selección
             }
 
 
