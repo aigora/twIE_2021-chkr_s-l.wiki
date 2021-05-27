@@ -165,7 +165,7 @@ terminar_partida) a 0 porque se ha comido en este turno.</pre>
 tablero[comidasPosibles[n][2]] = tablero[comidasPosibles[n][0]]; //Devuelve el valor en la posición querida
 tablero[comidasPosibles[n][0]] = 2; //Quita la ficha movida
 tablero[comidasPosibles[n][1]] = 2; //Quita la ficha comida
-coronar(tablero); //Se comprueba si se corona
+coronar(tablero); //Se comprueba si se corona la pieza que ha comido
 for(j=0; j<=2; j++)
 {
      Pintar(tablero, comidasPosibles[n][j], false, Render, dim_cas); //Borrar la pieza la posición en la que estaba la pieza movida
@@ -203,3 +203,36 @@ if(pasar_turno)
 //se ha terminado la partida
 }
 ```
+<pre><b>Comprobar si es posible mover y hacerlo en caso afirmativo:<br></b>
+</pre>
+
+´´´c
+if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
+{
+    for (i=0; i<=nMovimientos_posibles; i++) //Para cada movimiento que puede hacer la pieza seleccionada
+    {
+        if (posicion == movimientosPosibles[i]) //Si la pieza seleccionada se puede mover a la posición seleccionada
+        {
+            tablero[posicion] = tablero[pieza]; //Se pone la ficha en la nueva posición
+            tablero[pieza] = 2; //Se borra la pieza de la posición anterior
+            coronar(tablero); //Se comprueba si se corona la pieza movida
+            Pintar(tablero, pieza, false, Render, dim_cas); //Se quita la ficha de la posición anterior
+
+            for(j=0; j<=nMovimientos_posibles; j++) //Se corrige la parte gráfica
+            {
+                Pintar(tablero, movimientosPosibles[j], false, Render, dim_cas); //Se borran los circulos de selección
+            }
+
+
+            pieza = -1;
+            turno_sin_comidos++;
+
+            turno++; //Se pasa turno
+            nComidas_posibles=puedeComer(tablero, turno, comidasPosibles); //Se comprueban las piezas que pueden comer en el turno
+//siguiente
+            fin_partida=terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se comprueba 
+//si se ha terminado la partida
+        }
+    }
+}
+´´´
