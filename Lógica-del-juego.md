@@ -1,19 +1,19 @@
 <h1>¿Cómo sabe el programa en que situación se encuentra la 
 partida?</h1>
-<pre>El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de 
-los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.
+<p>El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de 
+los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.</p>
 <img src="https://i.ibb.co/f1jCH1g/Numeracion-del-tablero.png" alt="Numeracion-del-tablero" border="0" ></a>
-De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</pre>
+<p>De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</p>
 
 
 <h3>¿Con qué valor se almacena cada tipo de ficha en el array tablero?</h3>
 
-<pre>    Peón amarillo: 0
-    Peón morado: 1
-    Casilla vacía: 2
-    Dama amarilla: 3
-    Dama morada: 4<br><br>
-Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.</pre>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Peón amarillo: 0<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Peón morado: 1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Casilla vacía: 2<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Dama amarilla: 3<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Dama morada: 4<br><br>
+Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.
 
 ```c 
 for (k=0;k<32;k++) //Se reinicia el tablero
@@ -25,17 +25,16 @@ for (k=0;k<32;k++) //Se reinicia el tablero
     else if(k<=31)
         tablero[k]=0;
 }
-```
+```</p>
 
 
 
 <h1>¿Cómo funciona el juego en sí?</h1>
 <h3>El bucle principal</h3>
-<pre>
-El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, hasta que la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">función
+<p>El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, hasta que la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">función
 terminar_partida</a> devuelva un numero distinto de 0.<br><br>
 
-Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de los jugadores.</pre>
+Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de los jugadores.
 ```c
 if (colorBot == turno % 2)
 {
@@ -50,7 +49,7 @@ else
     //El jugador hace su turno
 }
 ```
-<p>La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado. 
+La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega como moradas y -1 si está desactivado. 
 colorBot se asigna al seleccionar el modo de juego y sirve para anotar si el bot está activo y en caso de que lo esté,
 con que color está jugando. En caso de estar en modo multijugador la condición del if nunca se verificaría y el juego
 se da exclusivamente en la cláusula else, que comentaremos a continuación.</p>
