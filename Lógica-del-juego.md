@@ -139,8 +139,8 @@ else if(pieza != -1) //Si hay una pieza seleccionada
     n = -1;
     for(i=0; i<=nComidas_posibles; i++) //Para cada comida que puede realizar una pieza este turno
     {
-        if(pieza == comidasPosibles[i][0] && posicion == comidasPosibles[i][2]) //Si que la pieza seleccionada coma y
-//acabe en la posición seleccionada
+        if(pieza == comidasPosibles[i][0] && posicion == comidasPosibles[i][2]) //Si que la pieza seleccionada coma
+//y acabe en la posición seleccionada
         {
             n = i;
         }
@@ -239,7 +239,7 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
             turno++; //Se pasa turno
             nComidas_posibles = puedeComer(tablero, turno, comidasPosibles); //Se comprueban las piezas que pueden
 //comer en el turno siguiente
-            fin_partida=terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles);
+            fin_partida=terminar_partida(tablero,turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles);
 //Se comprueba si se ha terminado la partida
         }
     }
