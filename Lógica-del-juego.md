@@ -34,8 +34,8 @@ for (k=0;k<32;k++) //Se reinicia el tablero
 <h1>¿Cómo funciona el juego en sí?</h1>
 <h3>El bucle principal</h3>
 <pre>
-El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, hasta que la función
-terminar partida devuelva un numero distinto de 0.<br><br>
+El juego funciona dentro de un bucle que estará activo hasta que se acabe la partida, es decir, hasta que la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">función
+terminar_partida</a> devuelva un numero distinto de 0.<br><br>
 
 Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de los jugadores.</pre>
 ```c
@@ -60,7 +60,7 @@ exclusivamente en la cláusula else, que comentaremos a continuación.</pre>
 
 <h3>El juego en el turno de un jugador</h3>
 
-<pre>Lo primero que se ejecuta en el turno de un jugador es la función pos_raton, la cual devuelve la casilla que se ha pulsado
+<pre>Lo primero que se ejecuta en el turno de un jugador es la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/SDL-3:-Manejo-de-rat%C3%B3n.">función pos_raton</a>, la cual devuelve la casilla que se ha pulsado
 (su valor de 0 a 31 según el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero o en 
 las casillas negras, donde no se pueden colocar fichas).
 Tras esto comprueba si se ha pulsado un lugar válido. Si no fuese así, el bucle ejecuta de nuevo desde el principio hasta que la
@@ -76,7 +76,7 @@ if(posicion!=-1)
 <pre><b>Círculos de selección:<br></b>
 En el caso de que la posición seleccionada sea una de las casillas jugables, se borrarían los círculos de selección anteriores
 si los hubiera, y si en la posición seleccionada hay una pieza del color al que le toca mover en este turno, esta se almacena en la
-variable pieza, y esta puede hacer algún movimiento, estos se dibujan.</pre>
+variable pieza, y si esta puediese hacer algún movimiento, estos se dibujan.</pre>
 ```c
 if(tablero[posicion] % 3 == turno % 2) //Si la pieza selecciona corresponde al color que juega este turno
 {
@@ -125,7 +125,7 @@ if(tablero[posicion] % 3 == turno % 2) //Si la pieza selecciona corresponde al c
 ```
 <pre>Esto se realiza a partir de las variable movimientosPosibles, que contiene las posiciones a donde puede mover una pieza dada, y
 comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dado y la posición a la que llegan tras
-comer. Estas variables estan explicadas a fondo en las funciones puedeMover y puedeComer respectivamente.<br><br>
+comer. Estas variables estan explicadas a fondo en las funciones <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeMover">puedeMover</a> y <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">puedeComer</a> respectivamente.<br><br>
 
 <b>Comprobar si la pieza seleccionada puede comer:<br></b>
 En el caso de que ya haya una ficha seleccionada y no se pulse en otra del mismo color, se busca el el array comidasPosibles la
@@ -159,10 +159,10 @@ else
 Si se puede comer entonces se actualiza el tablero cambiando la pieza seleccionada a la posición seleccionada, borrando tanto la
 pieza de su posición anterior como la pieza comida y comprobando si la pieza movida se <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-Coronar">corona</a>. Tras esto se actualiza visualmente el
 tablero y se comprueba si la pieza que ha comido puede comer de nuevo. En caso negativo se pasa turno, se mira las piezas que puede
-comer el siguiente jugador en su turno y se comprueba si se ha acabado la partida, y en caso negativo, no se hace nada, dejando que
+comer el siguiente jugador en su turno y se comprueba si se ha acabado la partida (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">Función terminar_partida</a>), y en caso negativo, no se hace nada, dejando que
 al dar la vuelta el bucle el mismo jugador juegue como si fuese un turno nuevo. Después de comprobar esto, y en ambos casos, se
-inicializa pieza a -1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable explicada en 
-terminar_partida) a 0 porque se ha comido en este turno.</pre>
+inicializa pieza a -1 para indicar que no hay ninguna pieza seleccionada y se fija turnos_sin_comidos (variable utilizada en 
+<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">terminar_partida</a>) a 0 porque se ha comido en este turno.</pre>
 
 ```c
 tablero[comidasPosibles[n][2]] = tablero[comidasPosibles[n][0]]; //Devuelve el valor en la posición querida
@@ -208,10 +208,10 @@ if(pasar_turno)
 ```
 <pre><b>Comprobar si es posible mover y hacerlo en caso afirmativo:<br></b>
 En el caso de que la pieza seleccionada no se encuentre entre las piezas que pueden comer, se comprueba si hay piezas que puedan
-comer, y en caso negativo, se mueve si la pieza puede realizar algún movimiento. Para mover se actualiza la función tablero con la
+comer, y en caso negativo, se mueve si la pieza puede realizar algún movimiento (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeMover">Función puedeMover</a>). Para mover se actualiza la función tablero con la
 nueva posición de la ficha y quitándola de la casilla en la que se encontraba antes. Tras esto se pintas las casillas que se han
-alterado, se deselecciona la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este y se lanza la función
-fin_partida para ver si esta se ha acabado.</pre>
+alterado, se deselecciona la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">Función puedeComer</a>) y se lanza la función
+<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">fin_partida</a> para ver si esta se ha acabado.</pre>
 
 ```c
 if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
@@ -245,8 +245,8 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
 ```
 
 <h3>El juego en el turno del bot:</h3>
-<pre>En el turno del bot se invoca la función IA, que hace el movimiento del bot. Tras esto se pasa de turno, se miran las piezas que
-pueden comer en el siguiente turno y se comprueba si la pertida ha terminado.</pre>
+<pre>En el turno del bot se invoca la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-IA">función IA</a>, que hace el movimiento del bot. Tras esto se pasa de turno, se miran las piezas que
+pueden comer en el siguiente turno (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">Función puedeComer</a>) y se comprueba si la partida ha terminado (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">Función terminar_partida</a>).</pre>
 
 ```c
 IA(tablero, dificil, turno, comidasPosibles, nComidas_posibles, Render, dim_cas); //El bot hace su movimiento
