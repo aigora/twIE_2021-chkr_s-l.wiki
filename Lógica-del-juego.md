@@ -1,19 +1,19 @@
 <h1>¿Cómo sabe el programa en que situación se encuentra la 
 partida?</h1>
-<p>El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de 
-los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.</p>
+<pre>El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de 
+los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.
 <img src="https://i.ibb.co/f1jCH1g/Numeracion-del-tablero.png" alt="Numeracion-del-tablero" border="0" ></a>
-<p>De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</p>
+De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</pre>
 
 
 <h3>¿Con qué valor se almacena cada tipo de ficha en el array tablero?</h3>
 
-<p>    Peón amarillo: 0
+<pre>    Peón amarillo: 0
     Peón morado: 1
     Casilla vacía: 2
     Dama amarilla: 3
-    Dama morada: 4<br><br></pre>
-Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.
+    Dama morada: 4<br><br>
+Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.</pre>
 
 ```c 
 for (k=0;k<32;k++) //Se reinicia el tablero
@@ -26,7 +26,6 @@ for (k=0;k<32;k++) //Se reinicia el tablero
         tablero[k]=0;
 }
 ```
-</p>
 
 
 
