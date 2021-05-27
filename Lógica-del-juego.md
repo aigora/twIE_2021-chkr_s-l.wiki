@@ -36,6 +36,7 @@ El juego funciona dentro de un bucle que estará activo hasta que se acabe la pa
 terminar_partida</a> devuelva un numero distinto de 0.<br><br>
 
 Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de los jugadores.</pre>
+
 ```c
 if (colorBot == turno % 2)
 {
