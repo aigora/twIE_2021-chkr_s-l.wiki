@@ -1,4 +1,3 @@
-<pre>
 <h1>¿Cómo sabe el programa en que situación se encuentra la 
 partida?</h1>
 <pre>El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de 
@@ -210,7 +209,7 @@ if(pasar_turno)
 En el caso de que la pieza seleccionada no se encuentre entre las piezas que pueden comer, se comprueba si hay piezas que puedan
 comer, y en caso negativo, se mueve si la pieza puede realizar algún movimiento (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeMover">Función puedeMover</a>). Para mover se actualiza la
 función tablero con la nueva posición de la ficha y quitándola de la casilla en la que se encontraba antes. Tras esto se pintas las
-casillas que se han alterado, se deselecciona la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">Función puedeComer</a>) y se lanza la función
+casillas que se han alterado, se deselecciona la ficha, se pasa turno y se comprueba si hay piezas que pueden comer en este (<a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-puedeComer">Función<br>puedeComer</a>) y se lanza la función
 <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/Funci%C3%B3n-terminar_partida">fin_partida</a> para ver si esta se ha acabado.</pre>
 
 ```c
