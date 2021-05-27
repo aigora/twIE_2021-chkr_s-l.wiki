@@ -254,9 +254,9 @@ pueden comer en el siguiente turno (<a href="https://github.com/aigora/twIE_2021
 ```c
 IA(tablero, dificil, turno, comidasPosibles, nComidas_posibles, Render, dim_cas); //El bot hace su movimiento
 turno++; //Se pasa turno
-nComidas_posibles=puedeComer(tablero, turno, comidasPosibles); //Se comprueban que piezas se pueden comer en el
+nComidas_posibles = puedeComer(tablero, turno, comidasPosibles); //Se comprueban que piezas se pueden comer en el
 //siguiente turno
-fin_partida=terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
+fin_partida = terminar_partida(tablero, turno_sin_comidos, pieza, turno, nComidas_posibles, comidasPosibles); //Se
 //comprueba si ha terminado la partida
 ```
 </p>
