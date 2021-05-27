@@ -122,7 +122,7 @@ if(tablero[posicion] % 3 == turno % 2) //Si la pieza selecciona corresponde al c
 }
 ```
 <pre>Esto se realiza a partir de las variable movimientosPosibles, que contiene las posiciones a donde puede mover una pieza dada, y
-comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dad y la posición a la que llegan tras
+comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dado y la posición a la que llegan tras
 comer. Estas variables estan explicadas a fondo en las funciones puedeMover y puedeComer respectivamente.<br><br>
 
 En el caso de que ya haya una ficha seleccionada y no se pulse en otra del mismo color, se busca el el array comidasPosibles la
