@@ -247,6 +247,7 @@ if(nComidas_posibles == -1) //Si no se puede comer con ninguna pieza este turno
 <h3>El juego en el turno del bot:</h3>
 <pre>En el turno del bot se invoca la función IA, que hace el movimiento del bot. Tras esto se pasa de turno, se miran las piezas que
 pueden comer en el siguiente turno y se comprueba si la pertida ha terminado.</pre>
+
 ```c
 IA(tablero, dificil, turno, comidasPosibles, nComidas_posibles, Render, dim_cas); //El bot hace su movimiento
 turno++; //Se pasa turno
