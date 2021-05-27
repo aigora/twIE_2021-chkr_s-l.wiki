@@ -13,7 +13,7 @@ los espacios del vector la situación de la casilla correspondiente según la im
     Casilla vacía: 2
     Dama amarilla: 3
     Dama morada: 4<br><br></pre>
-Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.</p>
+Teniendo ya todo esto fijado inicializamos el tablero justo antes de iniciar la partida.
 
 ```c 
 for (k=0;k<32;k++) //Se reinicia el tablero
@@ -26,7 +26,7 @@ for (k=0;k<32;k++) //Se reinicia el tablero
         tablero[k]=0;
 }
 ```
-
+</p>
 
 
 
