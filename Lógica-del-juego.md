@@ -25,8 +25,8 @@ for (k=0;k<32;k++) //Se reinicia el tablero
     else if(k<=31)
         tablero[k]=0;
 }
-```</p>
-
+```
+</p>
 
 
 <h1>¿Cómo funciona el juego en sí?</h1>
