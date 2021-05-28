@@ -43,7 +43,8 @@ nComidas = -1;
 
 do
 {
-    nComidas = dondeCome(tablero, turno, comidasPosibles[pieza][2], comidasPosibles1); //Se ve si la pieza puede comer otra vez
+    nComidas = dondeCome(tablero, turno, comidasPosibles[pieza][2], comidasPosibles1);//Se ve si la pieza puede
+//comer otra vez
     SDL_Delay(time1);
     if(nComidas != -1) //Si puede comer otra vez
     {
@@ -75,7 +76,8 @@ for (i=0; i<32; i++) //Para cada casilla
             if (l<=10) { l++; }
             for (j=0; j<=nMovimientosPosibles; j++)
             {
-                if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno))//sobrevive) //Si la pieza sobrevive al comer
+                if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno))//sobrevive) //Si la pieza sobrevive
+//al comer
                 {
                     movidas[k][0] = i;
                     movidas[k][1] = movimientosPosibles[j];
@@ -176,7 +178,8 @@ for (i=0; i<32; i++) //Para cada casilla
             {
                  for (j=0; j<=nMovimientosPosibles; j++) //Para cada movimiento que puede hacer la pieza
                 {
-                    if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno)) //Si no es comida al turno siguiente haciendo ese movimiento este //se añade a la lista
+                    if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno)) //Si no es comida al turno
+//siguiente haciendo ese movimiento este se añade a la lista
                     {
                         movidas[k][0] = i;
                         movidas[k][1] = movimientosPosibles[j];
@@ -203,7 +206,8 @@ for (i=0; i<32; i++) //Para cada casilla
             if (l<=10) { l++; }
             for (j=0; j<=nMovimientosPosibles; j++) //Por cada movimiento
             {
-                if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno))//sobrevive) //Si la pieza no es comida en la posición a la que llega en //el turno siguiente
+                if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno))//sobrevive) //Si la pieza no es
+//comida en la posición a la que llega en el turno siguiente
                 {
                     movidas[k][0] = i;
                     movidas[k][1] = movimientosPosibles[j];
