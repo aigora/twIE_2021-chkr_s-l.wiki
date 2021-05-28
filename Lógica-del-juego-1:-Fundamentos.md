@@ -1,7 +1,7 @@
 <h1>¿Cómo sabe el programa en que situación se encuentra la 
 partida?</h1>
 <p>El tablero el nuestro programa está almacenado como un vector de enteros de dimensión 32, guardando en cada uno de los espacios del vector la situación de la casilla correspondiente según la imagen siguiente.</p>
-<img src="https://i.ibb.co/f1jCH1g/Numeracion-del-tablero.png" alt="Numeracion-del-tablero" border="0" ></a>
+<img src="https://i.ibb.co/SJ5cRLn/Numeracion-del-tablero.png" alt="Numeracion-del-tablero" border="0" ></a>
 <p>De esta manera podemos controlar que tipo de ficha hay en cada casilla en todo momento.</p>
 
 
