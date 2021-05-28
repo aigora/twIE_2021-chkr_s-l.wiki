@@ -58,6 +58,7 @@ bool _in(int x, int n);
 
 <h1>¿Cómo lo hace?</h1>
 <p>Tras cargar el array seleccionado lo recorre para ver si el valor se encuentra en este y devuelve la respuesta.
+
 ```c
 while (i < j && !respuesta)
 {
