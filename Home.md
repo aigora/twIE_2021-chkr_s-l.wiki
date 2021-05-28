@@ -10,6 +10,7 @@ En este proyecto de las damas ha habido dos ramas principales que han sido la pa
 * [Lógica del juego 2: Función puedeComer](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-2:-Funci%C3%B3n-puedeComer)
 * [Lógica del juego 3: Función puedeMover](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-3:-Funci%C3%B3n-puedeMover)
 * [Lógica del juego 4: Función Coronar](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-4:-Funci%C3%B3n-Coronar)
+* [Lógica del juego 4.5: Función noEsComidaAlMover](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-4.5:-Funci%C3%B3n-noEsComidaAlMover)
 * [Lógica del juego 5: Función IA](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-5:-Funci%C3%B3n-IA)
 * [Lógica del juego 6: Función terminar_partida](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-6:-Funci%C3%B3n-terminar_partida)
 
