@@ -3,7 +3,7 @@ void IA(int tablero[], bool dificil, int turno, int comidasPosibles[][3],int nCo
 ```
 
 <h1>Argumentos:</h1>
-<p>La función utiliza el tablero, con la información de que hay en cada casilla; el booleano dificil, asignado al seleccionar la dificultas; la matriz comidasPosibles, con las piezas que se pueden comer este turno; el nComidasPosibles, para poder recorrer la matriz comidasposibles y Render y dim_cas para pintar el movimiento que se realice.</p>
+<p>La función utiliza el tablero, con la información de que hay en cada casilla; el booleano dificil, asignado al seleccionar la dificultad; la matriz comidasPosibles, con las piezas que se pueden comer este turno; el nComidasPosibles, para poder recorrer la matriz comidasposibles y Render y dim_cas para pintar el movimiento que se realice.</p>
 
 <h1>Salida:</h1>
 <p>La función IA altera el array tablero en función de los movimientos del bot.</p>
