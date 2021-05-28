@@ -55,3 +55,18 @@ bool _in(int x, int n);
     <td><img src="https://i.ibb.co/MCDTY0y/in-7.png" alt="_in 7"></td>
   </tr>
 </table>
+
+<h1>¿Cómo lo hace?</h1>
+<p>Tras cargar el array seleccionado lo recorre para ver si el valor se encuentra en este y devuelve la respuesta.
+´´´c
+while (i < j && !respuesta)
+{
+    if (x == array[i])
+    {
+        respuesta = true;
+    }
+    i++;
+}
+return respuesta;
+´´´
+</p>
