@@ -76,8 +76,7 @@ for (i=0; i<32; i++) //Para cada casilla
             if (l<=10) { l++; }
             for (j=0; j<=nMovimientosPosibles; j++)
             {
-                if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno))//sobrevive) //Si la pieza sobrevive
-//al comer
+                if (noEsComidaAlMover(tablero, i, movimientosPosibles[j], turno)) //Si la pieza sobrevive al comer
                 {
                     movidas[k][0] = i;
                     movidas[k][1] = movimientosPosibles[j];
