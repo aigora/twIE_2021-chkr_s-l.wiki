@@ -7,4 +7,4 @@ int puedeMover(int tablero[], int pieza, int movimientosPosibles[]);
 <p>Esta función devuelve las posiciones que a las que puede mover la ficha pasada en los argumentos en el array movimientosPosibles y el numero de movimientos que esta puede hacer (dimensión del vector movimientosPosibles).</p>
 <h1>¿Como lo hace?</h1>
 <p>Lo primero que ocurre en la función es la compensación por el desfase; que aparece al convertir el tablero, de dos dimensiones, al array tablero, de una dimensión por culpa del movimiento diagonal de las damas. Esto hace que para mover a la casilla de abajo a la derecha en una fila par haya que sumarle 5 a la posición de la que partimos, pero para hacer lo mismo desde una fila impar hay que sumarle solo 4. Esto se ve claramente en la imagen inferior.</p>
-<img style="width:100%" src="https://i.ibb.co/fdKdVPT/Desfase-puede-Mover.png" alt="Desfase-puede-Mover">
+<img style="width:374px" src="https://i.ibb.co/fdKdVPT/Desfase-puede-Mover.png" alt="Desfase-puede-Mover">
