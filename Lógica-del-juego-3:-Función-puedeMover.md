@@ -2,9 +2,22 @@
 int puedeMover(int tablero[], int pieza, int movimientosPosibles[]);
 ```
 <h1>Argumentos:</h1>
-<p>La función puede comer toma como argumentos el tablero (almacena que tipo de ficha se encuentra en cada casilla en todo momento), la pieza pulsada en este turno y el array movimientos_posibles que utilizará como salida.</p>
+<p>La función puedeMover toma como argumentos el tablero (almacena que tipo de ficha se encuentra en cada casilla en todo momento), la pieza pulsada en este turno y el array movimientos_posibles que utilizará como salida.</p>
 <h1>Salida:</h1>
 <p>Esta función devuelve las posiciones que a las que puede mover la ficha pasada en los argumentos en el array movimientosPosibles y el numero de movimientos que esta puede hacer (dimensión del vector movimientosPosibles).</p>
 <h1>¿Como lo hace?</h1>
 <p>Lo primero que ocurre en la función es la compensación por el desfase; que aparece al convertir el tablero, de dos dimensiones, al array tablero, de una dimensión por culpa del movimiento diagonal de las damas. Esto hace que para mover a la casilla de abajo a la derecha en una fila par haya que sumarle 5 a la posición de la que partimos, pero para hacer lo mismo desde una fila impar hay que sumarle solo 4. Esto se ve claramente en la imagen inferior.</p>
 <img src="https://i.ibb.co/r2L2K1X/Desfase-puede-Mover.png" alt="Desfase-puede-Mover">
+<p>La manera de solucionar este desfase es sumarle siempre j y que esta cambie según la línea en la que esté la pieza
+```c
+if ((int)(pieza/4)%2 == 0) //Comprueba que tipo de casilla es
+{
+    j = 5;
+}
+else
+{
+    j = 4;
+}
+```
+
+Tras esto comienza la función es sí. Primero se inicializa la i a -1 para que la función devuelva este valor en caso de que no se pueda hacer ningún movimiento. Tras esto se comprueba si la pieza no es in peón morado (antes de invocar la función hay un control que descarta que la pieza sea una casilla vacía, esto nos deja con que sea un peón amarillo o una dama de cualquiera de los dos colores, es decir, las piezas que mueven hacia arriba), y si no lo es, se comprueba si desde donde está esta puede realizar el movimiento que se le pide. </p>
