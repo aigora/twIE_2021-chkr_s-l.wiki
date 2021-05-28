@@ -15,7 +15,7 @@ bool noEsComidaAlMover(int tablero[], int pieza, int posicion, int turno);
 for (i=0; i<32; i++) //Para cada casilla
 {
     if (pieza == i) { tablero1[i] = 2; } //Si la casilla esa donde está la pieza bórrala
-    else if (posicion == i) {tablero1[i] = tablero[pieza]; } //Si la casilla es la posición pon la pieza en ese lugar
+    else if (posicion == i) {tablero1[i] = tablero[pieza]; }//Si la casilla es la posición pon la pieza en ese lugar
     else { tablero1[i] = tablero[i]; } //Deja el resto del tablero igual
 }
 ```
@@ -28,7 +28,8 @@ if (nComidas != -1) //Si en el siguiente turno el oponente puede comer
 {
     for (i=0; i<=nComidas; i++) //Para cada comida que puede hacer
     {
-        if (posicion == comidasPosibles[i][1] || pieza == comidasPosibles[i][2]) { return false; } //Si la pieza es comida
+        if (posicion == comidasPosibles[i][1] || pieza == comidasPosibles[i][2]) { return false; } //Si la pieza es
+//comida
     }
 }
 return true;
