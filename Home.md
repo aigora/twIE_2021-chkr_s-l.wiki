@@ -5,7 +5,8 @@ En este proyecto de las damas ha habido dos ramas principales que han sido la pa
 
 ## _Parte lógica:_
 
-* [Lógica del juego 1: fundamentos](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-1:-fundamentos)
+* [Lógica del juego 1: Fundamentos](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-1:-fundamentos)
+* [Lógica del juego 1.5: Función _in](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-1.5:-Funci%C3%B3n-_in)
 * [Lógica del juego 2: Función puedeComer](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-2:-Funci%C3%B3n-puedeComer)
 * [Lógica del juego 3: Función puedeMover](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-3:-Funci%C3%B3n-puedeMover)
 * [Lógica del juego 4: Función Coronar](https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-4:-Funci%C3%B3n-Coronar)
