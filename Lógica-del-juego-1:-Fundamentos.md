@@ -119,7 +119,7 @@ if(tablero[posicion] % 3 == turno % 2) //Si la pieza selecciona corresponde al c
 Esto se realiza a partir de las variable movimientosPosibles, que contiene las posiciones a donde puede mover una pieza dada, y comidasPosibles, que contiene, entre otras cosas, las piezas que pueden comer en un turno dado y la posición a la que llegan tras comer. Estas variables están explicadas a fondo en las funciones <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-3:-Funci%C3%B3n-puedeMover">puedeMover</a> y <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-2:-Funci%C3%B3n-puedeComer">puedeComer</a> respectivamente.<br><br>
 
 <b>Comprobar si la pieza seleccionada puede comer:<br></b>
-En el caso de que ya haya una ficha seleccionada y no se pulse en otra del mismo color, se busca el el array comidasPosibles la pieza como posición inicial y la posición como posición final, y en caso de encontrarse, se guarda en índice del array (n) en el que esto ocurre porque este es el movimiento que se da, siendo este una comida de ficha. En caso contrario el índice (n) quedará a -1, simbolizando que no se da una comida.
+En el caso de que ya haya una ficha seleccionada y no se pulse en otra del mismo color, se busca el el array comidasPosibles la pieza como posición inicial y la posición como posición final, y en caso de encontrarse, se guarda el índice del array (n) en el que esto ocurre porque este es el movimiento que se da, siendo este una comida de ficha. En caso contrario el índice (n) quedará a -1, simbolizando que no se da una comida.
 
 ```c
 else if(pieza != -1) //Si hay una pieza seleccionada
