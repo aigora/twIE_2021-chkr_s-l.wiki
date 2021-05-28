@@ -33,4 +33,4 @@ if (nComidas != -1) //Si en el siguiente turno el oponente puede comer
     }
 }
 return true;
-```</p>
+```
