@@ -1,3 +1,6 @@
+```c
+int puedeMover(int tablero[], int pieza, int movimientosPosibles[]);
+```
 <h1>Argumentos:</h1>
 <p>La función puede comer toma como argumentos el tablero (almacena que tipo de ficha se encuentra en cada casilla en todo momento), la pieza pulsada en este turno y el array movimientos_posibles que utilizará como salida.</p>
 <h1>Salida:</h1>
