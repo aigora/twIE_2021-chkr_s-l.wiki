@@ -34,7 +34,7 @@ for (i = 0; i <= 22; i++) //Para el cuadrado de 8x8
 </tr>
 </table>
 
-Después de esto, se compensa por el desfase entre líneas. Como se ve en la imagen inferior para mover a la casilla de abajo a la derecha desde una fila par hay sumar 5 a la posición actual, pero desde una fila impar solo hay que sumar 4.</p>
+Después de esto, se compensa por el desfase entre líneas. Como se ve en la imagen inferior para mover a la casilla de abajo a la derecha desde una fila par hay que sumar 5 a la posición actual, pero desde una fila impar solo hay que sumar 4.</p>
 <img src="https://i.ibb.co/5kKZ5kH/Desfase-puede-Comer.png" alt="Desfase puedeComer">
 <p>En ambos casos sumaremos k pero esta cambiará su valor dependiendo de la fila. Como se aprecia en la imagen, para mover dos veces en la misma dirección siempre hay que sumar 9, independientemente de la fila de la que se parta. Al sumarle este k el cuadrado pasa a ser el central, donde podemos empezar a mirar si las piezas pueden ser comidas.<br><br>
 
