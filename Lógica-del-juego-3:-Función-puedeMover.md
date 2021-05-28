@@ -69,4 +69,6 @@ if (tablero[pieza] != 0) //Si la pieza no es morada tiene los siguientes movimie
 
 return i;
 ```
+
+Nota: Se utiliza para la función que mover hacia abajo a la derecha dos casillas siempre corresponde con sumar 9 a la posición inicial.
 </p>
