@@ -10,6 +10,7 @@ void IA(int tablero[], bool dificil, int turno, int comidasPosibles[][3],int nCo
 
 <h1>Funcionamiento:</h1>
 <p>Lo primero que ocurre es la selección de dificultad.
+
 ```c
 if (dificil)
 {
