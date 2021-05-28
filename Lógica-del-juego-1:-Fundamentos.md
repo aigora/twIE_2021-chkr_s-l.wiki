@@ -34,6 +34,7 @@ for (k=0;k<32;k++) //Se reinicia el tablero
 terminar_partida</a> devuelva un numero distinto de 0.<br><br>
 
 Lo primero que ocurre en el bucle es un if que separa los turnos del bot del de los jugadores.
+
 ```c
 if (colorBot == turno % 2)
 {
@@ -55,6 +56,7 @@ La variable colorBot toma el valor 0 si el bot juega como amarillas, 1 si juega 
 
 <p>Lo primero que se ejecuta en el turno de un jugador es la <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/SDL-3:-Manejo-de-rat%C3%B3n.">función pos_raton</a>, la cual devuelve la casilla que se ha pulsado (su valor de 0 a 31 según el array tablero) o -1 en el caso de que se haya pulsado en un lugar no jugable (fuera del tablero o en las casillas negras, donde no se pueden colocar fichas).<br>
 Tras esto comprueba si se ha pulsado un lugar válido. Si no fuese así, el bucle ejecuta de nuevo desde el principio hasta que la posición sea una válida.
+
 ```c
 posicion = pos_raton(dim_cas,32);
 if(posicion != -1)
