@@ -9,7 +9,7 @@ void IA(int tablero[], bool dificil, int turno, int comidasPosibles[][3],int nCo
 <p>La función IA altera el array tablero en función de los movimientos del bot.</p>
 
 <h1>Funcionamiento:</h1>
-<p>Nota: Durante la función se utiliza la función dondeCome, que tiene la misma función que la finción <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-3:-Funci%C3%B3n-puedeMover">puedeMover</a> pero para las comidas.<br>
+<p>Nota: Durante la función se utiliza la función dondeCome, que tiene la misma función que la función <a href="https://github.com/aigora/twIE_2021-chkr_s-l/wiki/L%C3%B3gica-del-juego-3:-Funci%C3%B3n-puedeMover">puedeMover</a> pero para las comidas.<br>
 Lo primero que ocurre es la selección de dificultad.
 
 ```c
